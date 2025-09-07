@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Verifica IMC</string>
+    <string name="height">Altura (cm)</string>
+    <string name="weight">Peso (kg)</string>
+
+    <string name="imc_severely_low_weight">Severamente abaixo do peso</string>
+    <string name="imc_very_low_weight">Muito abaixo do peso</string>
+    <string name="imc_low_weight">Abaixo do peso</string>
+    <string name="normal">Normal</string>
+    <string name="imc_high_weight">Acima do peso</string>
+    <string name="imc_so_high_weight">Obesidade Grau I</string>
+    <string name="imc_severely_high_weight">Obesidade Grau II</string>
+    <string name="imc_extreme_weight">Obesidade Grau III</string>
+    <string name="imc_response">IMC: %1$.2f</string>
+    <string name="mode_description">Botão para alternar modo de cores</string>
+    <string name="light_mode">Modo Claro</string>
+    <string name="dark_mode">Modo Escuro</string>
+</resources>
